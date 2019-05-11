@@ -1,1 +1,3 @@
-Welcome to the QzoneExporter wiki!
+# Fork相关
+
+- 提交代码到自己仓库时注意删除账号、cookie等信息
